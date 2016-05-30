@@ -1,4 +1,6 @@
 Welcome to the WBA-Aufgabe-11.04.2016 wiki!
+
+
 **Erklären Sie die Unterschiede geläufiger Standards für Zeichensätze im Web!**
 
 Verschiedene Zeichensätze unterstützen unterschiedlich viele verschiedene Zeichen.
